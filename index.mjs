@@ -82,7 +82,7 @@ export const handler = async () => {
 
   const body = [
     `Estate Watchdog — ${new Date().toISOString().slice(0, 16)}Z`,
-    `Account 034362054546 · ${flagged}/${REGIONS.length} regions with findings`,
+    `${flagged}/${REGIONS.length} regions with findings`,
     cost ? `\nSpend (prev month | MTD):  ${cost}` : "",
     "",
     sections.join("\n\n"),
