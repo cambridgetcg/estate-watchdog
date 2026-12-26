@@ -8,7 +8,7 @@ cd "$(dirname "$0")"
 
 REGION=us-east-1
 ACCT=$(aws sts get-caller-identity --query Account --output text)
-EMAIL="${WATCHDOG_EMAIL:-alex@sinovai.com}"
+EMAIL="${WATCHDOG_EMAIL:?Set WATCHDOG_EMAIL to the address that should get the report}"
 FN=estate-watchdog
 ROLE=estate-watchdog-role
 SCHED_ROLE=estate-watchdog-scheduler-role
