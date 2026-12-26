@@ -19,8 +19,8 @@ Least-privilege role: `ec2:Describe*`, `rds:Describe*`, `ce:GetCostAndUsage`, `s
 
 ## Deploy
 ```sh
-bash deploy.sh                       # defaults: email alex@sinovai.com, Mondays 13:00 UTC
-WATCHDOG_EMAIL=you@x.com bash deploy.sh
+export WATCHDOG_EMAIL=you@example.com   # who gets the report; there is no default
+bash deploy.sh                          # Mondays 13:00 UTC
 WATCHDOG_CRON='cron(0 8 ? * FRI *)' bash deploy.sh
 ```
 Idempotent — re-run to update code/config. **Confirm the SNS email subscription** (one click) or no mail arrives.
